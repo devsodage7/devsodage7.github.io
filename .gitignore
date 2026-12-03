@@ -1,0 +1,8 @@
+# Local-only files
+.env
+.env.*
+.secrets
+node_modules/
+build/
+dist/
+
